@@ -10,8 +10,9 @@ void setup() {
 
 void loop() {
   // put your main code here, to run repeatedly:
-  int a;
-  
+  int a,b,c,d;
+  float z,y,x;
+
 }
 
 // put function definitions here:
