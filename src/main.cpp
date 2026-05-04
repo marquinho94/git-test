@@ -13,6 +13,8 @@ void loop() {
   int a,b,c,d;
   float z,y,x;
 
+  //cosas de linea main
+
 }
 
 // put function definitions here:
